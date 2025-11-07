@@ -8,7 +8,7 @@ import lombok.Data;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
-import java.util.Date;
+
 
 /**
  * 短信验证码存储表
@@ -48,6 +48,7 @@ public class SmsVerifyCode implements Serializable {
      */
     private Integer used;
 
+    private LocalDateTime createdAt;
 
     @TableField(exist = false)
     private static final long serialVersionUID = 1L;

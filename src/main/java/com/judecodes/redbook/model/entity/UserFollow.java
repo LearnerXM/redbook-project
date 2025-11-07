@@ -5,7 +5,8 @@ import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import java.io.Serializable;
-import java.util.Date;
+import java.time.LocalDateTime;
+
 import lombok.Data;
 
 /**
@@ -31,6 +32,8 @@ public class UserFollow implements Serializable {
      */
     private Long followUserId;
 
+
+    private LocalDateTime createdAt;
 
 
     @TableField(exist = false)

@@ -7,7 +7,8 @@ import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
 
 import java.io.Serializable;
-import java.util.Date;
+import java.time.LocalDateTime;
+
 
 /**
  * 用户基础信息表
@@ -62,6 +63,9 @@ public class User implements Serializable {
      */
     private String role;
 
+    private LocalDateTime createdAt;
+
+    private LocalDateTime updatedAt;
 
 
     @TableField(exist = false)
